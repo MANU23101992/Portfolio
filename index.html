@@ -2,41 +2,85 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Manish Kumar - Identity Architect</title>
+  <title>Manish Kumar - Portfolio</title>
   <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Roboto&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Roboto', sans-serif; }
+    h1, h2, h3 { font-family: 'Poppins', sans-serif; }
+    html { scroll-behavior: smooth; }
+  </style>
 </head>
 <body class="bg-gray-50 text-gray-900">
-  <!-- Hero Section -->
-  <section class="h-screen flex flex-col justify-center items-center">
-    <h1 class="text-5xl font-bold">Manish Kumar</h1>
-    <p class="mt-4 text-xl">Senior Identity Architect | Saviynt Certified</p>
-    <a href="#about" class="mt-6 px-6 py-2 bg-black text-white rounded">Explore</a>
+
+  <!-- Hero -->
+  <section class="h-screen flex flex-col justify-center items-center bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 text-white">
+    <h1 class="text-6xl font-extrabold">Manish Kumar</h1>
+    <p class="mt-4 text-2xl">Senior Identity Architect | Saviynt Certified</p>
+    <a href="#summary" class="mt-6 px-8 py-3 bg-white text-indigo-600 font-semibold rounded-lg shadow-lg hover:scale-105 transition-transform">
+      Explore My Work
+    </a>
   </section>
 
-  <!-- About Section -->
-  <section id="about" class="py-20 px-10">
-    <h2 class="text-3xl font-semibold mb-4">About Me</h2>
-    <p>Results-driven Saviynt IGA Solutions Architect with 11.6 years of experience...</p>
+  <!-- Summary -->
+  <section id="summary" class="py-20 px-10">
+    <h2 class="text-4xl font-bold mb-6">Professional Summary</h2>
+    <p class="max-w-3xl">Results-driven Saviynt IGA Solutions Architect and IAM Pre-Sales Leader with 11.6 years of experience in developing enterprise identity governance strategies and executing technical sales...</p>
   </section>
 
-  <!-- Work Section -->
+  <!-- Work History -->
   <section id="work" class="py-20 px-10 bg-gray-100">
-    <h2 class="text-3xl font-semibold mb-4">Experience</h2>
-    <ul>
-      <li><strong>Associate Director</strong> – PwC, Pune</li>
-      <li><strong>Manager</strong> – KPMG, Bengaluru</li>
-      <li><strong>Senior Consultant</strong> – IBM India</li>
-      <li><strong>Product Specialist</strong> – Saviynt India</li>
-      <li><strong>Assistant Manager</strong> – Deloitte</li>
+    <h2 class="text-4xl font-bold mb-6">Work History</h2>
+    <div class="grid md:grid-cols-2 gap-8">
+      <div class="p-6 bg-white rounded-lg shadow hover:shadow-xl transition">
+        <h3 class="text-2xl font-semibold">Associate Director – PwC</h3>
+        <p class="mt-2 text-gray-600">Led Saviynt IGA solutions, strategic initiatives, and revenue growth.</p>
+      </div>
+      <div class="p-6 bg-white rounded-lg shadow hover:shadow-xl transition">
+        <h3 class="text-2xl font-semibold">Manager – KPMG</h3>
+        <p class="mt-2 text-gray-600">Architected Saviynt IGA platforms for enterprise clients.</p>
+      </div>
+      <!-- Add IBM, Saviynt, Deloitte cards here -->
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="py-20 px-10">
+    <h2 class="text-4xl font-bold mb-6">Skills</h2>
+    <div class="flex flex-wrap gap-4">
+      <span class="px-4 py-2 bg-indigo-100 text-indigo-700 rounded-lg">Saviynt IGA</span>
+      <span class="px-4 py-2 bg-indigo-100 text-indigo-700 rounded-lg">RBAC/PBAC</span>
+      <span class="px-4 py-2 bg-indigo-100 text-indigo-700 rounded-lg">Oracle/MySQL</span>
+      <span class="px-4 py-2 bg-indigo-100 text-indigo-700 rounded-lg">Client Management</span>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section id="certifications" class="py-20 px-10 bg-gray-100">
+    <h2 class="text-4xl font-bold mb-6">Certifications</h2>
+    <ul class="list-disc pl-6">
+      <li>Saviynt Certified Advanced IGA Professional</li>
+      <li>Microsoft Certified: Security, Compliance, and Identity Fundamentals</li>
+      <li>Oracle Cloud Infrastructure AI Foundations Associate</li>
+      <li>SailPoint Partner Technical Sales Professional</li>
     </ul>
   </section>
 
-  <!-- Contact Section -->
-  <section id="contact" class="py-20 px-10">
-    <h2 class="text-3xl font-semibold mb-4">Contact</h2>
+  <!-- Education -->
+  <section id="education" class="py-20 px-10">
+    <h2 class="text-4xl font-bold mb-6">Education</h2>
+    <p>B.Tech, Computer Science – KNIT Sultanpur (GPA 82.24%)</p>
+    <p>12th – Kendriya Vidyalaya Shillong (GPA 86.4%)</p>
+    <p>10th – Kendriya Vidyalaya Shillong (GPA 87.4%)</p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-20 px-10 bg-gray-100">
+    <h2 class="text-4xl font-bold mb-6">Contact</h2>
     <p>Email: manis.kr269@gmail.com</p>
     <p>Phone: +91-9811728607</p>
-    <p><a href="https://linkedin.com/in/manish-kumar-a7a57758" target="_blank">LinkedIn</a></p>
+    <p><a href="https://linkedin.com/in/manish-kumar-a7a57758" target="_blank" class="text-indigo-600 hover:underline">LinkedIn</a></p>
   </section>
+
 </body>
 </html>
